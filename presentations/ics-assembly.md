@@ -90,17 +90,19 @@ Class logistics
 ⚠️ [Lab2 截止 12 月 18 日 23:59（今晚）]{.text-orange-500}
 Online Judge 将会同时关闭 {.opacity-60}
 
-Lab3 DOSLab 已经发布在智慧树(AI 教学中心)平台，截止时间 **2027 年 1 月 4 日 23:59**.
+Lab3 DOSLab 预计今晚 20:00 发布在智慧树(AI 教学中心)平台，截止时间 **2027 年 1 月 4 日 23:59**.
 
 2027 年 1 月 1 日（周五）*元旦放假*，因此实验截止时间延长到 1 月 4 日晚，好好过个元旦👴
 
 **实验要求**（详细要求见[实验讲义](https://chrjeb.cn/ics-lab3.html)）：
-- **文件命名** `Lab3-姓名-学号.pdf`
+- **文件命名** `Lab3-姓名-学号.pdf` 和 `Lab3-Code-姓名-学号.zip`
 - **实验报告内容** 包括实验过程（重点：简述程序的思路）与截图（编写代码、汇编并运行程序）、遇到的问题（如果有）.
 
 **实验内容**：
 
 本次实验，你允许在**AI**的辅助下阅读相关文档，但需要自己独立完成汇编代码的编写与调试。
+
+**NOTE** 本次实验检查形式为**课上检查**
 
 ---
 
@@ -109,6 +111,7 @@ Presentation
 
 - `3cedb46f7f0fb13be21294a21d1f1c2273ab9debc3ef737f4d910fa6667dc49e` - Lab2 BombLab（11.20）
 - `ef1ab43f38cfd68bb731ef7fe1bae3f1563f8905f8747a048cc7048998456af8` - Lab2 BombLab（12.11，上周）
+- `28761b4773da301b38f9960060cdad646c6dcb4578f1507b60e7d95c7f3fefec` - Lab2 BombLab
 
 为了~~好玩~~保护隐私，上面是同学的 `学号||姓名` sha256
 
@@ -586,7 +589,6 @@ start:  mov     ax,@DATA
 ```asm
 ; Old Version (掌握) MASM_v5.1.pdf 5.2 p95
         TITLE   hello
-        .STACK  100h
         ASSUME cs:CODE, ds:DATA, es:DATA
 DATA    SEGMENT
 message DB      "Hello, world.", 13, 10
